@@ -1,0 +1,330 @@
+*{
+    box-sizing: border-box;
+}
+
+
+html, body{
+    margin: 0;
+    height: 95%;
+}
+
+body{
+    width: 90%;
+    margin: 25px auto;
+}
+
+/*------------------- Secciones -------------------*/
+section {
+    border: 2px solid black;
+    font-size: 20px;
+}
+
+.busqueda{
+    display: flex;      /*Flex desplaza los elementos en una sola fila sin necesidad de asignar direccion*/
+    align-items: center;
+    background-color: #5C7AEA;
+}
+
+
+.busqueda input{
+    flex:2;             /*Ocupa la cantidad de fracciones de espacio en flex*/
+    text-align: left;
+    font-size: 25px;
+    margin: 5px 30px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.busqueda button{
+    background-color: #C8B6FF;
+    border: 3px solid #8B5CF6;
+    color: #5B21B6;
+    align-items: center;
+    align-content: center;
+    border-radius: 10px;
+    margin: 10px 20px;
+    padding: 20px 35px;
+    font-size: 20px;
+}
+
+.listas {
+    display: flex;
+    height: 90%;
+}
+
+.listas > *{
+    flex: 1;
+}
+
+.listas section > *{
+    margin: 10px;
+}
+
+.listas h4{
+    align-items: center;
+}
+
+
+/*-------------------- Elementos de capa superior -*/
+
+dialog {
+    height: 500px;
+    width: 600px;
+    align-items: center;
+}
+
+dialog div {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    gap: 15px;
+}
+
+.menuTarea div > input, textarea {
+    font-size: 20px;
+}
+
+.menuTarea div .nombreTarea{
+    height: 20%;
+    border-radius: 20px;
+}
+
+.menuTarea div .descpTarea{
+    height: 60%;
+    resize: none;
+    border-radius: 10px;
+}
+
+.menuTarea div .botones{
+    display: flex;
+    flex-direction: row;
+    height: 20%;
+    justify-content: space-between;
+    align-content: center;
+}
+
+.menuTarea div .botones > button{
+    padding: 5%;
+
+}
+
+.menuTarea div .botones > .cerrar{
+    border: 2px solid red;
+    color: red;
+    background-color:rgb(255, 211, 211);
+}
+
+.menuTarea div .botones > .guardar{
+    border: 2px solid blue;
+    color: blue;
+    background-color: rgb(196, 233, 255);
+
+}
+
+/*------------------------------Listas--------------------------------*/
+/*-------------------- Tareas -------------------*/
+
+ul {
+    padding: 0px;
+
+}
+
+.tareas > ul {
+    height: 86%;
+    overflow-y: auto;
+}
+
+ul li{
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type:none;
+    font-size: larger;
+    background-color: #FFF4CC;
+    border: 3px solid #E7C566;
+    border-radius: 10px;
+    margin: 10px 20px;
+    padding: 15px 10px;
+}
+
+ul li > button{
+    flex:1;
+    padding: 5px 10px;
+}
+
+
+ul li > .eliminarT{
+    background-color: #FAD4D4;
+    border: 2px solid #D95C5C;
+    color: #A32626;
+    font-size: 15px;
+}
+
+ul li > .editarT{
+    background-color: #D7ECFA;
+    border: 2px solid #4A90E2;
+    color: #1E5AA8;
+    font-size: 15px;
+}
+
+ul li > .estadoT{
+    border: 2px solid #5cea63;
+    background-color: #dcffdc;
+    color: #35c73c;
+    font-size: 15px;
+}
+
+ul li > button:active{
+    border: 2px solid black;
+    background-color: rgb(190, 190, 190);
+    color: black;
+}
+
+
+ul li > span{
+    flex:15;
+}
+
+.tareas li p > button{
+    background-color: blue;
+}
+
+.tareas li > div {   
+    width: 100%;
+    padding: 5px;
+}
+
+.tareas li div > button {   
+    padding: 15px;
+    font-size: 20px;
+}
+
+.tareas li > .esconder {
+    display: none;
+    
+}
+
+/*------------------ Grupos de Estados--------------------*/
+.estado{
+    overflow-y: auto;
+}
+
+.estado > ul{
+    margin: 20px 10px;
+}
+
+.estado > .activo{
+    border: 5px solid #5C7AEA;
+    background-color: #ecf0fa;
+}
+
+
+.estado > .pendiente{
+    border: 5px solid #E7A83A;
+    background-color: #fff4e3;
+}
+
+.estado > .terminado{
+    border: 5px solid #48e73a;
+    background-color: #cdffc7;
+}
+
+.estado > .descartado{
+    border: 5px solid #D46A6A;
+    background-color: #F8D9D9;
+}
+
+.estado ul > h4{
+    margin: 0;
+    border-radius: 0%;
+    align-content: center;
+}
+
+.estado .activo > h4{
+    background-color: lightblue;
+    border: 2px solid blue;
+}
+
+
+.estado .pendiente > h4{
+    background-color: rgb(255, 217, 147);
+    border: 2px solid orange;
+}
+
+.estado .terminado > h4{
+    background-color: rgb(121, 224, 121);
+    border: 2px solid green;
+}
+
+.estado .descartado > h4{
+    background-color: rgb(255, 145, 145);
+    border: 2px solid red;
+}
+
+.estado ul h4{
+    color: black;
+}
+
+.estado li p > button{
+    background-color: blue;
+}
+
+.estado li > div {   
+    width: 100%;
+    padding: 5px;
+}
+
+.estado li div > button {   
+    padding: 15px;
+    font-size: 20px;
+}
+
+.estado li > .esconder {
+    display: none;
+    
+}
+
+
+
+/*------------------- Titulos -------------------*/
+
+h4, h2 {
+    display: flex;
+    background-color: #4F6FD8;
+    color: #FFFFFF;
+    padding: 10px 40px;
+    margin: 10px;
+    border-radius: 10px;
+    border: 2px solid black;
+    text-align: center;
+    
+}
+
+h4 > button{
+    flex: 1;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color: rgb(0, 217, 255);
+}
+
+button:hover{
+    background-color: rgb(190, 190, 190);
+}
+
+button:active{
+    background-color: grey;
+}
+
+
+h4 > span {
+    flex: 15;
+}
+
+
+
+
+
+
+
+
+

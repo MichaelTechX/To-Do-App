@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    
+    <link rel="stylesheet" href="estilo.css">
+
+
+    
+    <title>To Do App</title>
+</head>
+
+<body>
+
+    <section class="busqueda">
+        <h2>To Do</h2>
+        <input type="text" placeholder="Buscar tarea...">
+        <button><span class="material-symbols-outlined">filter_list</span>Filter</button>
+    </section>
+
+    <div class="listas">
+       
+        <section class="tareas">
+            <h4><span>Lista de Tareas</span><button><span class="material-symbols-outlined">add</span></button></h4>
+            <ul class="listTareas">
+
+                <dialog class="menuTarea">
+                    <div>
+                        <h4>Nueva tarea</h4>
+                        <input class="nombreTarea" type="text" placeholder="Nombre de tarea...">
+                        <textarea class="descpTarea"  placeholder="Descripcion..."></textarea>
+                        <div class="botones">
+                            <button class="cerrar">Cerrar</button>
+                            <button class="guardar">Guardar</button>
+                        </div>
+                    </div>
+                </dialog>
+
+                <li><span>primera tarea: Tarea de pruebas</span><button class="eliminarT"><span class="material-symbols-outlined">delete</span></button><button class="editarT"><span class="material-symbols-outlined">edit</span></button><button class="estadoT"><span class="material-symbols-outlined">drag_handle</span></button>
+                    <div class="esconder">
+                        <p>Descripcion de tarea</p>
+                        <button class="eActivo">Activo</button>
+                        <button class="ePendiente">pendiente</button>
+                        <button class="eTerminado">terminado</button>
+                        <button class="eDescartado">Descartado</button>
+                    </div>
+                </li>
+                <li><span>segunda tarea</span><button class="eliminarT"><span class="material-symbols-outlined">delete</span></button><button class="editarT"><span class="material-symbols-outlined">edit</span></button><button class="estadoT"><span class="material-symbols-outlined">drag_handle</span></button>
+                    <div class="esconder">
+                        <p>Descripcion de tarea</p>
+                        <button class="eActivo">Activo</button>
+                        <button class="ePendiente">pendiente</button>
+                        <button class="eTerminado">terminado</button>
+                        <button class="eDescartado">Descartado</button>
+                    </div>
+                </li>
+                <li><span>Tercera tarea</span><button class="eliminarT"><span class="material-symbols-outlined">delete</span></button><button class="editarT"><span class="material-symbols-outlined">edit</span></button><button class="estadoT"><span class="material-symbols-outlined">drag_handle</span></button>
+                    <div class="esconder">
+                        <p>Descripcion de tarea</p>
+                        <button class="eActivo">Activo</button>
+                        <button class="ePendiente">pendiente</button>
+                        <button class="eTerminado">terminado</button>
+                        <button class="eDescartado">Descartado</button>
+                    </div>
+                </li>
+            </ul>
+            
+        </section>
+
+        <section class="estado">
+            <h4><span>Estados</span><button><span class="material-symbols-outlined">menu_open</span></button></h4>
+            <ul class="activo">
+                <h4>Tareas activas</h4>
+                <li><span>Primera tarea</span><button class="eliminarT"><span class="material-symbols-outlined">delete</span></button><button class="editarT"><span class="material-symbols-outlined">edit</span></button><button class="estadoT"><span class="material-symbols-outlined">drag_handle</span></button>
+                    <div class="esconder">
+                        <p>Descripcion de tarea</p>
+                        <button class="eActivo">Activo</button>
+                        <button class="ePendiente">pendiente</button>
+                        <button class="eTerminado">terminado</button>
+                        <button class="eDescartado">Descartado</button>
+                    </div></li>
+                <li><span>Segunda tarea</span><button class="eliminarT"><span class="material-symbols-outlined">delete</span></button><button class="editarT"><span class="material-symbols-outlined">edit</span></button><button class="estadoT"><span class="material-symbols-outlined">drag_handle</span></button>
+                    <div class="esconder">
+                        <p>Descripcion de tarea</p>
+                        <button class="eActivo">Activo</button>
+                        <button class="ePendiente">pendiente</button>
+                        <button class="eTerminado">terminado</button>
+                        <button class="eDescartado">Descartado</button>
+                    </div></li>
+            </ul>
+
+            <ul class="pendiente">
+                <h4>Tareas pendientes</h4>
+                <li><span>Primera tarea</span><button class="eliminarT"><span class="material-symbols-outlined">delete</span></button><button class="editarT"><span class="material-symbols-outlined">edit</span></button><button class="estadoT"><span class="material-symbols-outlined">drag_handle</span></button>
+                    <div class="esconder">
+                        <p>Descripcion de tarea</p>
+                        <button class="eActivo">Activo</button>
+                        <button class="ePendiente">pendiente</button>
+                        <button class="eTerminado">terminado</button>
+                        <button class="eDescartado">Descartado</button>
+                    </div></li>
+                <li><span>Segunda tarea</span><button class="eliminarT"><span class="material-symbols-outlined">delete</span></button><button class="editarT"><span class="material-symbols-outlined">edit</span></button><button class="estadoT"><span class="material-symbols-outlined">drag_handle</span></button>
+                    <div class="esconder">
+                        <p>Descripcion de tarea</p>
+                        <button class="eActivo">Activo</button>
+                        <button class="ePendiente">pendiente</button>
+                        <button class="eTerminado">terminado</button>
+                        <button class="eDescartado">Descartado</button>
+                    </div></li>
+            </ul>
+
+            <ul class="terminado">
+                <h4>Tareas terminadas</h4>
+                <li><span>Primera tarea</span><button class="eliminarT"><span class="material-symbols-outlined">delete</span></button><button class="editarT"><span class="material-symbols-outlined">edit</span></button><button class="estadoT"><span class="material-symbols-outlined">drag_handle</span></button>
+                    <div class="esconder">
+                        <p>Descripcion de tarea</p>
+                        <button class="eActivo">Activo</button>
+                        <button class="ePendiente">pendiente</button>
+                        <button class="eTerminado">terminado</button>
+                        <button class="eDescartado">Descartado</button>
+                    </div></li>
+                <li><span>Segunda tarea</span><button class="eliminarT"><span class="material-symbols-outlined">delete</span></button><button class="editarT"><span class="material-symbols-outlined">edit</span></button><button class="estadoT"><span class="material-symbols-outlined">drag_handle</span></button>
+                    <div class="esconder">
+                        <p>Descripcion de tarea</p>
+                        <button class="eActivo">Activo</button>
+                        <button class="ePendiente">pendiente</button>
+                        <button class="eTerminado">terminado</button>
+                        <button class="eDescartado">Descartado</button>
+                    </div></li>
+            </ul>
+
+            <ul class="descartado">
+                <h4>Tareas descartadas</h4>
+                <li><span>Primera tarea</span><button class="eliminarT"><span class="material-symbols-outlined">delete</span></button><button class="editarT"><span class="material-symbols-outlined">edit</span></button><button class="estadoT"><span class="material-symbols-outlined">drag_handle</span></button>
+                    <div class="esconder">
+                        <p>Descripcion de tarea</p>
+                        <button class="eActivo">Activo</button>
+                        <button class="ePendiente">pendiente</button>
+                        <button class="eTerminado">terminado</button>
+                        <button class="eDescartado">Descartado</button>
+                    </div></li>
+                <li><span>Segunda tarea</span><button class="eliminarT"><span class="material-symbols-outlined">delete</span></button><button class="editarT"><span class="material-symbols-outlined">edit</span></button><button class="estadoT"><span class="material-symbols-outlined">drag_handle</span></button>
+                    <div class="esconder">
+                        <p>Descripcion de tarea</p>
+                        <button class="eActivo">Activo</button>
+                        <button class="ePendiente">pendiente</button>
+                        <button class="eTerminado">terminado</button>
+                        <button class="eDescartado">Descartado</button>
+                    </div></li>
+            </ul>
+        </section>
+
+        <dialog class="menuEdicion">
+            <div>
+                <h4>Nueva tarea</h4>
+                <input class="nombreTarea" type="text" placeholder="Nombre de tarea...">
+                <textarea class="descpTarea"  placeholder="Descripcion..."></textarea>
+                <div class="botones">
+                    <button class="cerrar">Cerrar</button>
+                    <button class="guardar">Guardar</button>
+                </div>
+            </div>
+        </dialog>
+    </div>
+
+
+
+    <script src="scripts.js"></script>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
